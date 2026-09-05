@@ -72,9 +72,13 @@ public class Board extends JPanel implements ActionListener {
         
         locateApple();
         
-        timer = new Timer(140, this);
+        timer = new Timer(80, this);
         timer.start();
+        
+        
+        
     }
+    
     
     public void locateApple() {
         int r = (int)(Math.random() * RANDOM_POSITION);
